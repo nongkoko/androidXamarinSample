@@ -1,0 +1,23 @@
+
+# Local secrets and environment-specific configuration
+.env*
+*.env
+**/*.env
+**/my.env
+**/appsettings.Development.json
+**/secrets*.json
+**/*.pfx
+**/*.p12
+**/*.publishsettings
+**/*.pubxml
+# IDE and generated build output
+.vs/
+**/.vs/
+**/bin/
+**/obj/
+**/TestResults/
+**/*.user
+**/*.suo
+**/node_modules/
+**/dist/
+**/coverage/
